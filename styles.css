@@ -1,0 +1,275 @@
+
+/* INDEX HTML */
+
+.header {
+  background-image: url("images/pool_aftern.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  padding: 6rem 1rem;
+  text-align: center;
+  color: #FFD700;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;      /* vertically centers text */
+  align-items: center;          /* horizontal centering */
+  position: relative;
+}
+
+.header-photo {
+  position: absolute;
+  top: 50%; /* vertically center */
+  left: 2%;  /* adjust horizontal position */
+  transform: translateY(-50%);
+  width: 250px;   /* bigger */
+  height: auto;   /* keeps aspect ratio */
+  border-radius: 50%; /* circular photo */
+  border: 2px solid #ffffff; /* optional border for visibility */
+}
+
+.header h1 {
+  font-size: 4rem;
+  margin-bottom: 0.5rem;
+}
+
+.header h4 {
+  font-size: 1.5rem;             /* adjust subtitle */
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.section-divider {
+  width: 60px;
+  border-top: 2px solid #ffffff; /* makes a small white divider */
+  margin: 1rem auto;
+}
+
+.menu a {
+  color: red;
+  text-decoration: none;
+  margin: 0 1rem;
+  opacity: 0.8;
+}
+
+.menu a:hover {
+  opacity: 1;
+}
+
+.menu a.active {
+  font-weight: 600;
+  opacity: 1;
+  border-bottom: 2px solid white;
+  pointer-events: none; /* optional: disables clicking */
+}
+
+body {
+    background-color: #f5f7fa;
+    color: #212529;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 0;
+    text-align: left;
+}
+
+.content {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 1.6;
+}
+
+.content p {
+  line-height: 1.7;
+  margin-bottom: 1.4rem;
+  font-size: 1.05rem;
+  color: #0f0f0f;
+}
+
+.container {
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+h4 {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.section-divider {
+  width: 700px;
+  max-width: 100%;
+  margin: 1.5rem auto 0.8rem auto;
+  border: none;
+  border-top: 1px solid #ccc;
+}
+
+p {
+  max-width: 700px;
+  line-height: 1.6;
+  margin: 0 1.5rem 1.2em 1.5rem;
+}
+
+footer.footer {
+  background-color: #B3C7FF;  /* light gray / blue */
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+/* Override main-content paragraph rules */
+footer.footer p {
+  max-width: none;
+  margin: 0.6rem auto;
+}
+
+/* Center the divider */
+footer.footer .section-divider {
+  width: 700px;
+  max-width: 100%;
+  margin: 1.2rem auto;
+  border: none;
+  border-top: 1px solid #ccc;
+}
+
+/* Center social icons */
+footer.footer .social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  margin: 1rem 0;
+}
+
+footer.footer .social-icons a {
+  font-size: 1.5rem;
+  color: #555;
+}
+
+/* Optional hover */
+footer.footer .social-icons a:hover {
+  opacity: 0.7;
+}
+
+.social-icons {
+  margin: 1rem 0;
+}
+
+.social-icons a {
+  margin: 0 0.8rem;
+  color: #555;
+  font-size: 1.5rem;
+  transition: color 0.3s;
+}
+
+.social-icons a[href*="facebook"] { color: #3b5998; }
+.social-icons a[href*="instagram"] { color: #E1306C; }
+.social-icons a[href*="x.com"] { color: #000; /* X brand is black */}
+.social-icons a[href*="linkedin"] { color: #0077b5; }
+
+.social-icons a:hover { opacity: 0.7; }
+
+
+/* RESEARCH HTML */
+
+.page-header {
+  text-align: center;
+  margin: 3rem 0 2.5rem;
+}
+
+.page-header h1 {
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.three-columns {
+  display: flex;
+  gap: 2.5rem;
+  max-width: 1100px;
+  margin: 0 auto 4rem;
+  padding: 0 1.5rem;
+}
+
+.column {
+  flex: 1;
+}
+
+.column h2 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #477bff;
+  padding-bottom: 0.3rem;
+}
+
+.column ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.column li {
+  margin-bottom: 0.7rem;
+  line-height: 1.5;
+}
+
+.bibtex_template { display: none; }
+
+#bibtex_display p {
+  margin-bottom: 0.8rem;
+  line-height: 1.5;
+}
+
+.column ul {
+  list-style-type: disc; /* normal bullets */
+  padding-left: 20px;    /* space from the left edge */
+  margin: 0;             /* optional */
+}
+
+.highlight-name {
+    font-weight: bold;
+    color: #c00; /* red text, change as you like */
+}
+
+/* HOBBIES HTML */
+
+.card-body {
+  /* Remove flex */
+  /* display: flex;
+  flex-direction: column; */
+}
+
+.card-body ul,
+.card-body .row {
+  /* Remove margin-top auto */
+  /* margin-top: auto; */
+}
+
+.card-title {
+  font-weight: 600;
+  text-align: center; /* center titles */
+}
+
+.card a {
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+.card img {
+  transition: transform 0.2s ease;
+}
+
+.card img:hover {
+  transform: scale(1.04);
+}
+
+ul.list-unstyled li {
+  margin-bottom: 1rem;
+}

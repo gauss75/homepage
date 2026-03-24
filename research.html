@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Research | Iván Mejía</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="research">
+
+    <!-- Page header -->
+  <header class="page-header">
+    <!-- Left photo -->
+
+    <h1>Research</h1>
+    <img src="images/hs_ivan.jpg" alt="Iván Mejía" class="header-photo">
+
+    <hr class="section-divider">
+
+      <!-- Navigation -->
+    <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="research.html" class="active">Research</a>
+        <a href="data.html">Data</a>
+        <a href="hobbies.html">Hobbies</a>
+    </nav>
+
+  </header>
+
+  <!-- Three-column section -->
+  <section class="three-columns">
+
+    <div class="column">
+      <h2 style="text-align: center">Interests</h2>
+      <ul>
+        <li>Data-driven statistical modeling for population health</li>
+        <li>Applied demography: child mortality and population aging</li>
+        <li>Generational economy and intergenerational transfers</li>
+        <li>Social and geographic determinants of health</li>
+      </ul>
+    </div>
+
+    <div class="column">
+      <h2 style="text-align: center">Selected Publications</h2>
+
+      <!-- Container for BibTeX-js -->
+      <div id="bibtex_display">
+        <!-- BibTeX-js tag with filter -->
+        <bibtex src="publicaIMG_s.bib" filter="keywords:selected"></bibtex>
+      </div>
+
+      <!-- Template for display -->
+      <div class="bibtex_template" style="display:none;">
+        <p>
+          <span class="author"></span>
+          (<span class="year"></span>).
+          <span class="title"></span>.
+          <em><span class="journal"></span></em>.
+        </p>
+      </div>
+
+      <!-- Link to full list on Google Scholar -->
+      <p style="text-align: center; margin-top: 1rem;">
+        <a href="https://scholar.google.com/citations?user=SjT-Sg8AAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">
+          Full list at Google Scholar
+        </a>
+      </p>
+
+    </div>
+
+    <div class="column">
+      <h2 style="text-align: center">Projects</h2>
+      <ul>
+        <li>
+          <a href="https://www.ntaccounts.org/web/nta/show/" target="_blank" rel="noopener">
+            National Transfer Accounts
+          </a>          <ul>
+            <li>National Time Transfer Accounts</li>
+            <li>National Inclusion Accounts</li>
+          </ul>
+        </li>
+        <li>Lifespan Inequality in Sub-Saharan Africa</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/gh/pcooksey/bibtex-js@1.0.0/src/bibtex_js.min.js"></script>
+  <script>
+  window.onload = function() {
+    // Set the template only
+    BibtexParser.setDefaults({
+      template: ".bibtex_template"
+    });
+
+    // Manually parse the bibtex tags
+    var bibtexElements = document.getElementsByTagName("bibtex");
+    for (var i = 0; i < bibtexElements.length; i++) {
+      new BibtexDisplay(bibtexElements[i]);
+    }
+  };
+  </script>
+
+</body>
+</html>
+
+
+
+
+
+

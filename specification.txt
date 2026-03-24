@@ -1,0 +1,50 @@
+
+
+List of some different tags (>10) used in my code HTML tags:
+
+	1.	<!DOCTYPE html> — document type declaration
+	2.	<html> — root element
+	3.	<head> — metadata container
+	4.	<meta> — character set & viewport
+	5.	<title> — page title
+	6.	<link> — external CSS (Bootstrap, Font Awesome, custom styles)
+	7.	<script> — external JavaScript (Bootstrap bundle)
+	8.	<body> — page content
+	9.	<div> — layout containers (header, content, footer, social-icons, etc.)
+	10.	<img> — profile photo
+	11.	<h1> — main headings
+	12.	<h4> — subheading
+	13.	<hr> — horizontal divider
+	14.	<nav> — navigation menu
+	15.	<a> — hyperlinks (menu, email, social media)
+	16.	<p> — paragraphs
+	17.	<em> — emphasized (italicized) text
+	18.	<footer> — footer section
+	19.	<i> — icon elements (Font Awesome)
+
+List of some properties (> 5) used in my CSS code:
+	1.	background-image
+	2.	background-size
+	3.	background-position
+	4.	background-repeat
+	6.	color
+	7.	font-size
+	8.	margin
+	9.	padding
+	10.	text-align
+	11.	display
+	12.	justify-content
+	13.	align-items
+	14.	border
+	15.	border-radius
+	16.	line-height
+	17.	transition
+	18.	transform
+
+Brief description of the use of JavaScript in my code:
+
+    JavaScript was used to dynamically parse and display selected BibTeX publications on the Research page using a predefined HTML template.
+
+Brief description of the use of JavaScript in my code:
+
+    I used Bootstrap in my Data HTML page to create a responsive grid layout, style cards consistently, and enable interactive collapse buttons for showing or hiding source lists across different screen sizes.
